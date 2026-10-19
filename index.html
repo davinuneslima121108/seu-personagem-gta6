@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bangers&family=Lobster&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <title>Crie seu personagem</title>
+</head>
+
+<body>
+    <p class="nome">LUCIA</p>
+
+    <img class="personagem" src="img/lucia.png">
+
+    <div class="textos">
+
+        <p class="etiqueta">Selecione seu personagem</p>
+        <h1>Não é so <br> um Jogo</h1>
+        <p class="texto-apoio">Escolha uma lenda de Dev City. Ou tire uma selfie e vire uma.</p>
+
+    </div>
+
+    <div class="menu">
+
+        <img onclick="mudarPersonagem('Lucia', 'img/lucia.png', '#ff3cac')" class="avatar" src="img/lucia.png">
+        <img onclick="mudarPersonagem('Jason', 'img/jason.png', '#00b2c9')" class="avatar" src="img/jason.png">
+        <img onclick="mudarPersonagem('Cj', 'img/cj.png', '#7ed37e')" class="avatar" src="img/cj.png">
+
+        <label class="voce">📸
+
+            <!-- file(arquivos) accept(aceita) image/todas 
+             hidden (escondido)
+             change (quando mudar algo, faça algo)
+             this (isso aqui) - tudo que tem no input e enviar
+            -->
+
+            <input type="file" accept="image/*" hidden onchange="lerFoto(this)">
+
+        </label>
+
+    </div>
+
+    <script src=" https://js.puter.com/v2/ "></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
